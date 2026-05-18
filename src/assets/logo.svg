@@ -1,0 +1,26 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+  <!--
+    Border method: 4px white stroke on the outer hexagon.
+    Face fills (drawn on top) cover the inner 2px → only the outer 2px shows as border.
+    Because fills share the exact same vertices as the hexagon, no gap is possible anywhere.
+  -->
+
+  <!-- Outer hexagon — thick white stroke forms the border -->
+  <polygon points="50,16 80,32 80,66 50,82 20,66 20,32"
+           fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Face fills — drawn on top, cover inner half of the white stroke -->
+  <!-- Left face — black -->
+  <polygon points="20,32 50,48 50,82 20,66" fill="#111111"/>
+  <!-- Right face — red -->
+  <polygon points="80,32 50,48 50,82 80,66" fill="#CE1126"/>
+  <!-- Top face — green (last, so it seals the apex) -->
+  <polygon points="50,16 80,32 50,48 20,32" fill="#007A3D"/>
+
+  <!-- Internal dividing lines -->
+  <line x1="50" y1="48" x2="50" y2="82" stroke="white" stroke-width="2"/>
+  <line x1="50" y1="48" x2="20" y2="32" stroke="white" stroke-width="2"/>
+  <line x1="50" y1="48" x2="80" y2="32" stroke="white" stroke-width="2"/>
+
+</svg>

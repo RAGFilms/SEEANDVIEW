@@ -1,0 +1,29 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="100" height="100" fill="#050505" rx="20"/>
+
+  <!-- Corner brackets — green top, red bottom -->
+  <!-- Top-left -->
+  <path d="M14,32 L14,14 L32,14" fill="none" stroke="#007A3D" stroke-width="3" stroke-linecap="square"/>
+  <!-- Top-right -->
+  <path d="M68,14 L86,14 L86,32" fill="none" stroke="#007A3D" stroke-width="3" stroke-linecap="square"/>
+  <!-- Bottom-left -->
+  <path d="M14,68 L14,86 L32,86" fill="none" stroke="#CE1126" stroke-width="3" stroke-linecap="square"/>
+  <!-- Bottom-right -->
+  <path d="M68,86 L86,86 L86,68" fill="none" stroke="#CE1126" stroke-width="3" stroke-linecap="square"/>
+
+  <!-- Isometric cube in center -->
+  <!-- Top face — green -->
+  <polygon points="50,28 65,36 50,44 35,36" fill="#007A3D"/>
+  <!-- Left face — near-black -->
+  <polygon points="35,36 50,44 50,64 35,56" fill="#0d0d0d" stroke="#444" stroke-width="0.5"/>
+  <!-- Right face — red -->
+  <polygon points="65,36 50,44 50,64 65,56" fill="#CE1126"/>
+
+  <!-- White edge lines -->
+  <polyline points="50,28 65,36 65,56 50,64 35,56 35,36 50,28"
+            fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>
+  <line x1="50" y1="44" x2="50" y2="64" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="50" y1="44" x2="35" y2="36" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="50" y1="44" x2="65" y2="36" stroke="#ffffff" stroke-width="1.2"/>
+</svg>
